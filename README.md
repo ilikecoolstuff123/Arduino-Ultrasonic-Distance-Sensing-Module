@@ -1,3 +1,4 @@
+<img width="4032" height="3024" alt="PXL_20260727_214221181" src="https://github.com/user-attachments/assets/e2d72915-4f9b-43b6-81dc-d5fdfe59a3d3" />
 # Arduino HC-SR04 Ultrasonic Distance Sensor
 
 ## Overview
